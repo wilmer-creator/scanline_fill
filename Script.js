@@ -9,7 +9,7 @@ canvas.width = 800;
 canvas.height = 600;
 
 // Color de prueba
-ctx.fillstyle = "red";
+ctx.fillStyle = "red";
 
 // Dibujar cuadrado de prueba
 ctx.fillRect(100, 100, 150, 150);
